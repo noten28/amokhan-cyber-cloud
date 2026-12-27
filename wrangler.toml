@@ -10,7 +10,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "amokhan-cyber-cloud-db"
-database_id = "REPLACE_WITH_DATABASE_ID"
+database_id = "2de83a74-715c-48e8-9413-c167a06f49f4"
 migrations_dir = "migrations"
 
 [vars]
